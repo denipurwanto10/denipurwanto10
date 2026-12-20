@@ -178,7 +178,7 @@
 <text x="46" y="42" font-family="'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace" font-size="12.5" fill="#6f7aa8"><tspan fill="#a78bfa">❯</tspan> <tspan fill="#ffc857">curl</tspan> wttr.in/bandung</text><rect class="bc" x="214" y="31" width="7" height="13" rx="1" fill="#a78bfa"/>
 <text x="46" y="98" font-family="Inter,'SF Pro Display','Segoe UI',system-ui,sans-serif" font-size="46" font-weight="700" fill="#fff">22<tspan font-size="20" font-weight="500" fill="#a5b4fc" dy="-18">°C</tspan></text>
 <text x="158" y="80" font-family="Inter,'Segoe UI',system-ui,sans-serif" font-size="17" font-weight="600" fill="#e8ecff">Berawan</text>
-<text x="158" y="99" font-family="Inter,'Segoe UI',system-ui,sans-serif" font-size="12" fill="#8f9bc9">H 27° · L 22°</text>
+<text x="158" y="99" font-family="Inter,'Segoe UI',system-ui,sans-serif" font-size="12" fill="#8f9bc9">H 28° · L 22°</text>
 <g transform="translate(322 62)"><path d="M8 24H27a7 7 0 0 0 .8-13.9A10 10 0 0 0 8 12.4 6 6 0 0 0 8 24Z" fill="#c7d2fe"/></g>
 <text x="46" y="122" font-family="'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace" font-size="11.5" fill="#5d678f">// adem, cocok ngoding sambil ngopi</text>
 </g>
